@@ -3,7 +3,7 @@ using Microsoft.CodeAnalysis.Scripting;
 
 if(args.Length<1)
 {
-	Console.WriteLine(@"usage:\nAceObjectionCreator [C# script file path]");
+	Console.WriteLine("usage:\nAceObjectionCreator [C# script file path]");
 	return;
 }
 string code = File.ReadAllText(args[0]);
